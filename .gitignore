@@ -1,0 +1,7 @@
+target/
+.idea/*
+!.idea/runConfigurations/
+*.iml
+out/
+.DS_Store
+Thumbs.db

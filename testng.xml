@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo - Cycle 2">
+    <test name="Functional and regression suite">
+        <classes>
+            <class name="saucedemo.tests.LoginTests"/>
+            <class name="saucedemo.tests.InventoryTests"/>
+            <class name="saucedemo.tests.ProductDetailTests"/>
+            <class name="saucedemo.tests.CartTests"/>
+            <class name="saucedemo.tests.CheckoutTests"/>
+            <class name="saucedemo.tests.MenuTests"/>
+            <class name="saucedemo.tests.SessionTests"/>
+            <class name="saucedemo.tests.HeaderTests"/>
+        </classes>
+    </test>
+</suite>
